@@ -5,8 +5,8 @@ import type { PublicStore } from "@/features/admin/types";
 import { cn } from "@/lib/utils";
 
 const HOW = [
-  { icon: ClipboardListIcon, title: "Tell us about you", text: "Name, age and what's bothering you." },
-  { icon: VideoIcon, title: "See a doctor on video", text: "A registered doctor joins in a few minutes." },
+  { icon: ClipboardListIcon, title: "Tell us about your skin or hair", text: "Name, age and what's bothering you." },
+  { icon: VideoIcon, title: "See a specialist on video", text: "A registered skin & hair doctor joins in a few minutes." },
   { icon: PillIcon, title: "Collect your medicines", text: "The prescription goes straight to our counter." },
 ];
 
@@ -25,13 +25,14 @@ export function WelcomeStep({
     <div className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center gap-10 px-4 py-10">
       <div className="space-y-6 text-center">
         <span className="inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-sm font-medium text-secondary-foreground">
-          <ShieldCheckIcon className="size-4 text-primary" /> Registered doctors · Private & secure
+          <ShieldCheckIcon className="size-4 text-primary" /> Registered skin & hair doctors · Private & secure
         </span>
         <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
-          Talk to a doctor <span className="text-primary">right here.</span>
+          Skin & hair specialist, <span className="text-primary">right here.</span>
         </h1>
         <p className="mx-auto max-w-2xl text-lg text-pretty text-muted-foreground md:text-xl">
-          A video consultation at {store.name}. Your prescription is ready at the counter when the call ends.
+          A video consultation for skin, hair, scalp and nail problems at {store.name}. Your prescription is ready at the
+          counter when the call ends.
         </p>
         <div className="flex flex-col items-center gap-3">
           <Button size="lg" onClick={onStart} className="h-16 rounded-2xl px-10 text-xl shadow-lg">

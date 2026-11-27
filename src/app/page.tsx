@@ -64,11 +64,11 @@ export default function Home() {
 
         <section className="mt-12 max-w-3xl md:mt-16">
           <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-5xl">
-            A doctor in every store, <span className="text-primary">one tap away.</span>
+            A skin & hair specialist in every store, <span className="text-primary">one tap away.</span>
           </h1>
           <p className="mt-4 text-lg text-pretty text-muted-foreground">
-            Walk-in patients consult a qualified doctor over video from the store tablet. The e-prescription lands at the
-            pharmacy counter the moment the call ends.
+            Walk-in customers consult a qualified dermatologist or trichologist over video from the store kiosk. The
+            e-prescription lands at the pharmacy counter the moment the call ends.
           </p>
           <div className="mt-6 flex flex-wrap gap-6 text-sm text-muted-foreground">
             <span className="flex items-center gap-2">

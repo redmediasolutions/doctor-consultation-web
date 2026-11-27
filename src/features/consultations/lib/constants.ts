@@ -1,2 +1,25 @@
-export const FREQUENCIES = ["1-0-0", "0-1-0", "0-0-1", "1-0-1", "1-1-1", "1-1-1-1", "0-0-0-1 (SOS)", "Once a week"];
-export const TIMINGS = ["After food", "Before food", "With food", "Empty stomach", "At bedtime", "As needed"];
+export const FREQUENCIES = [
+  "1-0-0",
+  "0-1-0",
+  "0-0-1",
+  "1-0-1",
+  "1-1-1",
+  "0-0-0-1 (SOS)",
+  "Apply once daily",
+  "Apply twice daily",
+  "Apply at night",
+  "Alternate days",
+  "Twice a week",
+  "Once a week",
+];
+export const TIMINGS = [
+  "After food",
+  "Before food",
+  "Empty stomach",
+  "At bedtime",
+  "On affected area",
+  "On scalp",
+  "After bath",
+  "Leave 5 min, then wash",
+  "As needed",
+];

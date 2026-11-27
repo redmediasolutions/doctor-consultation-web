@@ -4,7 +4,7 @@ import { FormField } from "@/components/forms/form-field";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import type { PublicDoctor } from "@/features/admin/types";
-import { SPECIALTIES } from "@/lib/config";
+import { SPECIALTIES, SPECIALTY_INFO } from "@/lib/config";
 import { cn } from "@/lib/utils";
 import { Chip } from "../components/step-shell";
 import { COMMON_SYMPTOMS, DURATIONS } from "../lib/constants";
@@ -42,7 +42,7 @@ export function SymptomsForm({
           id="k-complaint"
           value={form.complaint}
           onChange={(e) => update({ complaint: e.target.value.slice(0, 1000) })}
-          placeholder="e.g. Fever since yesterday night, headache in the morning"
+          placeholder="e.g. Red itchy patches on both arms, spreading since last week"
           className="min-h-24 text-base"
         />
       </FormField>
@@ -69,14 +69,24 @@ export function SymptomsForm({
       </FormField>
 
       <section className="space-y-3">
-        <p className="font-medium">Which doctor would you like to see?</p>
-        <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+        <p className="font-medium">Is it about your skin or your hair?</p>
+        <div className="grid gap-3 sm:grid-cols-2">
           {SPECIALTIES.map((s) => {
             const free = availableDoctors.some((d) => d.specialty === s);
             const busy = !free && onlineDoctors.some((d) => d.specialty === s);
             return (
               <Chip key={s} selected={form.specialty === s} onClick={() => update({ specialty: s })}>
-                <span className="block">{s}</span>
+                <span className="block">
+                  {SPECIALTY_INFO[s].label} <span className="font-normal opacity-80">· {s}</span>
+                </span>
+                <span
+                  className={cn(
+                    "mt-0.5 block text-sm font-normal",
+                    form.specialty === s ? "text-primary-foreground/85" : "text-muted-foreground",
+                  )}
+                >
+                  {SPECIALTY_INFO[s].covers}
+                </span>
                 <span
                   className={cn(
                     "mt-0.5 flex items-center gap-1.5 text-xs font-normal",

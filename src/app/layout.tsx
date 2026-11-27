@@ -7,7 +7,7 @@ import { BRAND } from "@/lib/config";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: `${BRAND.name} — In-store teleconsultation`, template: `%s · ${BRAND.name}` },
+  title: { default: `${BRAND.name} — Skin & hair teleconsultation`, template: `%s · ${BRAND.name}` },
   description: BRAND.tagline,
 };
 

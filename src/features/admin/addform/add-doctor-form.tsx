@@ -26,7 +26,7 @@ export function AddDoctorForm({ onAdded }: { onAdded: () => void }) {
   const [open, setOpen] = useState(false);
   const [f, setF] = useState({
     name: "",
-    specialty: "General Physician",
+    specialty: SPECIALTIES[0] as string,
     qualification: "",
     registrationNo: "",
     experienceYears: "",

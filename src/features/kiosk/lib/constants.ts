@@ -1,24 +1,24 @@
 /** Same lists and timings as the Flutter kiosk (lib/core/constants/app_constants.dart). */
 export const COMMON_SYMPTOMS = [
-  "Fever",
-  "Cold & cough",
-  "Sore throat",
-  "Headache",
-  "Body ache",
-  "Stomach pain",
-  "Acidity",
-  "Loose motions",
-  "Vomiting",
+  "Acne / pimples",
   "Skin rash",
-  "Allergy",
-  "Joint pain",
-  "Back pain",
-  "BP check",
-  "Sugar / diabetes",
-  "Eye irritation",
+  "Itching",
+  "Fungal infection",
+  "Dark spots / pigmentation",
+  "Dry or flaky skin",
+  "Eczema",
+  "Psoriasis",
+  "Hives / skin allergy",
+  "Warts / skin growth",
+  "Boils / skin infection",
+  "Nail problem",
+  "Hair fall",
+  "Thinning / bald patches",
+  "Dandruff",
+  "Itchy scalp",
 ] as const;
 
-export const DURATIONS = ["Today", "1–2 days", "3–5 days", "1 week", "More than a week"] as const;
+export const DURATIONS = ["Few days", "1–2 weeks", "About a month", "1–6 months", "More than 6 months"] as const;
 
 /** Kiosk returns to the welcome screen this long after a consultation ends. */
 export const KIOSK_RESET_SECONDS = 90;
